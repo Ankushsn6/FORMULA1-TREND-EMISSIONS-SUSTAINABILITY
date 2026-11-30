@@ -21,7 +21,15 @@ A data-driven research project on using evidence to support business decisions.
 ## Read it
 - [Full report (PDF)](Speed_and_Sustainability_with_Recommendations.pdf)
 
-## Skills shown
-Research design, data interpretation, source evaluation, business recommendations.
+## Skills demonstrated
+- **Data-driven decision making:**
+- **Secondary data analysis:**
+- **Data triangulation and source evaluation:**
+- **Critical thinking on data quality:**
+- **Derived metrics:**
+- **Survey and experiment design:**
+- **Comparative and lifecycle analysis:**
+- **Data visualisation:**
+- **Business communication:**
 
 *Independent student project. Unofficial, not affiliated with or endorsed by Formula 1.*
