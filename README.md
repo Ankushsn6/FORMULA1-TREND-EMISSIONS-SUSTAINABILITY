@@ -19,7 +19,7 @@ A data-driven research project on using evidence to support business decisions.
 - Final recommendations on sustainability pressure, compliance and the Formula E format
 
 ## Read it
-- [Full report (PDF)](Speed_and_Sustainability.pdf)
+- [Full report (PDF)](Speed_and_Sustainability_with_Recommendations.pdf)
 
 ## Skills shown
 Research design, data interpretation, source evaluation, business recommendations.
