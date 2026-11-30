@@ -20,7 +20,6 @@ A data-driven research project on using evidence to support business decisions.
 
 ## Read it
 - [Full report (PDF)](Speed_and_Sustainability.pdf)
-- [Editable version (Word)](Speed_and_Sustainability_with_Recommendations.docx)
 
 ## Skills shown
 Research design, data interpretation, source evaluation, business recommendations.
