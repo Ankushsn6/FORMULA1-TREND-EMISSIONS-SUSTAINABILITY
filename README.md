@@ -1,2 +1,28 @@
-# FORMULA1-TREND-EMISSIONS-SUSTAINABILITY
-RESEARCH ON FORMULA1-TREND, EMISSIONS &amp; SUSTAINABILITY. HOW DATA DRIVEN DECISION MAKING CAN BE APPLIED IN THE FORMULA1 TO SEE DRIVERS BEHIND THE SURGE IN FAN FOLLOWING, EMISSIONS &amp; AND INCREASING DEMAND AND PRESSURE TO CONCEDE TO SUSTAINABILTY. WHY WE SHOULD AVOID JUMPING TO CONCLUSIONS JUST BY LOOKING AT A FEW GRAPHS AND KEY RECOMMENDATIONS FOR F1
+# Speed and Sustainability: Formula 1 Fan Engagement Research
+
+How do perceptions of Formula 1's emissions and engine technology shape fan
+engagement, and does this differ between newer and long-standing fans?
+
+A data-driven research project on using evidence to support business decisions.
+
+## Key questions
+1. **Popularity:** What attracted newer fans, and what role did *F1: The Movie* play?
+2. **Emissions:** How do environmental perceptions relate to intent to watch, attend and buy?
+3. **Technology:** Does a hybrid vs hypothetical fully electric F1 change perceived responsibility and engagement?
+4. **Fan segments:** Do these effects differ between newer and long-standing fans?
+
+## What's inside
+- Analysis of public data: ESPN viewership, social followers, attendance,
+  Ipsos bva (France) and Opinium (US) surveys, F1 carbon reporting, Greenly estimates
+- Formula 1 vs Formula E comparison (lifecycle emissions, performance, cost, road relevance)
+- Proposed survey experiment, split by fan tenure
+- Final recommendations on sustainability pressure, compliance and the Formula E format
+
+## Read it
+- [Full report (PDF)](Speed_and_Sustainability.pdf)
+- [Editable version (Word)](Speed_and_Sustainability_with_Recommendations.docx)
+
+## Skills shown
+Research design, data interpretation, source evaluation, business recommendations.
+
+*Independent student project. Unofficial, not affiliated with or endorsed by Formula 1.*
